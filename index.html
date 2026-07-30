@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ja"><head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Members</title>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4TNV6WX81W"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-4TNV6WX81W');
+</script>
+<style>
+  body { margin:0; font-family:'Segoe UI','Hiragino Sans',Meiryo,sans-serif;
+         background:#f1f5f9; display:flex; min-height:100vh;
+         align-items:center; justify-content:center; }
+  .card { background:#fff; border-radius:12px; padding:32px 36px;
+          box-shadow:0 4px 16px rgba(15,23,42,.08); width:min(90vw,340px);
+          text-align:center; }
+  h1 { font-size:15px; color:#334155; margin:0 0 18px; font-weight:600; }
+  input { width:100%; box-sizing:border-box; padding:10px 12px; font-size:15px;
+          border:1px solid #cbd5e1; border-radius:8px; margin-bottom:12px; }
+  button { width:100%; padding:10px; font-size:14px; font-weight:600;
+           color:#fff; background:#2563eb; border:none; border-radius:8px;
+           cursor:pointer; }
+  button:disabled { background:#93c5fd; }
+  .err { color:#dc2626; font-size:12px; min-height:16px; margin:8px 0 0; }
+</style></head>
+<body>
+<div class="card">
+  <h1>パスワードを入力してください</h1>
+  <form id="f">
+    <input type="password" id="pw" autocomplete="current-password" autofocus>
+    <button type="submit" id="btn">開く</button>
+  </form>
+  <p class="err" id="err"></p>
+</div>
+<script>
+(function() {
+  var SALT = "ZXu0gWUZwveeFGdHmV8PxQ==", IV = "lsWmUPffxWivfxvp", CT = "HQR1JghXHzWIAhwYHkrdAQSoUJOLDIZzDpi2FqLYlfEAVK2F00gbaymI8W6m+NfqILq/w/Lc7no8IcarFHOMI11byAVFaHzsHIyCOawPBwOG9FUOXCMPMNgx82QL4ChBmILATR4FPTe8cA/zc3asOt6VJKkQeWcpqW22Q0fKBCSS8BJostMV7zGiRC4AqHruC7waJ+C6Cv7m95B0bSQfv/QSRMsuf5xBSwgTFHu8xZ8lBELuP47RZ4Hj6/IDsSe5pbMM5S7VnhwqbAzYVWioXn/uwF3AYhaG+fpV36hNSBNSbsshLfbKh1+QPfS/wQsnjKgsmjiDS0ytb9Qch5viohN5Wfd45Z3HcmyIGQ44NLO6o3D2qg4llzKvsqJj16hdEbstJMf+Ba0yQCNjd9R0YIVmbHtQUS6Smo+TVYjQocInj4AXnfCT7hxnQ7CQ2v2gi5Dg7coDqYnV14iTsUvfK3OTHafNw5caaN0wM5KrQngliggBNfObz2NCDbvBRNJfCB/seBjRr4h2oZwnRW7uRkG60JR8y6+6C3MAxVMVb69c93EZwuA67Ft9HIH5cK9bmcjn6f2pARJAH6miURdxdtddrcHf6YyBjtAFVp0HHcrIkRAOz8caFHzixpAkLefV0mRvetA2LrRZw7ynQmRhKkaSeyjrmZ1ntz1B+Pn5Ui8d9ViEYBYbANvuJhs/bEjUtLRYZpiJwLRDUvVSozJlzJVLkBZDe0WzDY7VUi8knDH+GyyjBI6UwOVrtGZ2AP9OpPRoSXiZUvSwJo7DVm94M0/J6a/T1vkzrHgReyYPWsNwKy0SIYVsp21n77uw/eGLvRMlfA2YbbgpmXY8FGIxIlF4Yxd8gtlHKjDi5w+HQV2JSvQIOX4BXN49ViD8mIbHfFYA9E8qtD/i9UttMBmPUR8ionBBpcS/yERc2Hq2LL3dz3NLS/pPoPFTkzuiMjXbuXNoJeV8+J9jMycJ6kqaqDA63iMKYg89SXoewwqhdIk3gN92sqAsrHyQgXz4kYDBVOiDTh6w1gZt8ei9w3IAU6X2SA37+5tfvmeu2/v4DaAcNM9nG6u1ips1HqZq9vH35PIpYbATvp0/ID3awQmyTCokJyf5Lr65FhyY0uoU8vpSJZwvyRrt5ZefSNSLGYg8mc8c9D22oPh9N2uqCMgjIQaKmOwVl8ws7swKyxwhb96KUi7GBC4eGouXdkWleR2rKTG0kFanaEZBTsYm2zABbS/pKHkhFdCg64V6fqYftbBjIbR4Fh+1F/yI+5KKDJwo9d1nfqwP42l2xLmq5bvKdLggqKB5Z1NMuFZM9MaXlX+9K1iW0s7FlVlK8eBlrbWSY80n1rd5uQpQrD5GTsjoGszG2shkDqd+gQodd6eyVI/JlM+E1F8f44IKLBy3Fs+1ONp0HpoC7CCNz//yV3k41B25qZylqlMMRjbe63DwgnyyVSthHXpf/TURtWc/9z+P45MIhl6yBvcemNVZsvxxJ3ZUfan/xIN7lumn/S2nfDaKa8QhIUFfV2KzxfFAwuOKY6bdkwDzdkw5k6cAzE2pgYWOPuO3cya20hKyONuJrxh6M/pxF7WKRsmXXlKVumM0MSBc+SJFK93GHSLqUr+TKEHdRYlVzIBoWbgZNnzZoxfIqC+OjndnXck2M/DiYxy4caG1JF8V2EDDN1CZzyphcO3Ax0/qdYsr2i7Cz4gyJGMjV8LSFQrg8ZASOotFCQR+MhtbsvUmL/hqn79TQZF/VvVBkZkl57izpYEb2EBA+g==", ITERS = 300000;
+  var SS = "keiba_site_key";
+  function b64(s) {
+    var bin = atob(s), a = new Uint8Array(bin.length);
+    for (var i = 0; i < bin.length; i++) a[i] = bin.charCodeAt(i);
+    return a;
+  }
+  function hex(a) {
+    return Array.from(new Uint8Array(a)).map(function(x) {
+      return x.toString(16).padStart(2, "0"); }).join("");
+  }
+  function unhex(s) {
+    var a = new Uint8Array(s.length / 2);
+    for (var i = 0; i < a.length; i++) a[i] = parseInt(s.substr(i * 2, 2), 16);
+    return a;
+  }
+  async function deriveBits(pw) {
+    var km = await crypto.subtle.importKey("raw",
+      new TextEncoder().encode(pw), "PBKDF2", false, ["deriveBits"]);
+    return crypto.subtle.deriveBits(
+      {name: "PBKDF2", salt: b64(SALT), iterations: ITERS, hash: "SHA-256"},
+      km, 256);
+  }
+  async function tryKey(raw) {
+    var key = await crypto.subtle.importKey("raw", raw,
+      {name: "AES-GCM"}, false, ["decrypt"]);
+    var pt = await crypto.subtle.decrypt(
+      {name: "AES-GCM", iv: b64(IV)}, key, b64(CT));
+    return new TextDecoder().decode(pt);
+  }
+  function show(html, raw) {
+    try { localStorage.setItem(SS, hex(raw)); } catch (e) {}
+    // パース中のdocument.writeは追記になるため、パース完了を待ってから全置換する
+    function doShow() {
+      document.open();
+      document.write(html);
+      document.close();
+    }
+    if (document.readyState === "loading") {
+      document.addEventListener("DOMContentLoaded", doShow);
+    } else {
+      doShow();
+    }
+  }
+  var saved = null;
+  try { saved = localStorage.getItem(SS); } catch (e) {}
+  if (saved) {
+    var raw = unhex(saved).buffer;
+    tryKey(raw).then(function(html) { show(html, raw); })
+      .catch(function() { try { localStorage.removeItem(SS); } catch (e) {} });
+  }
+  document.getElementById("f").addEventListener("submit", function(ev) {
+    ev.preventDefault();
+    var btn = document.getElementById("btn");
+    var err = document.getElementById("err");
+    btn.disabled = true; err.textContent = "";
+    deriveBits(document.getElementById("pw").value).then(function(raw) {
+      return tryKey(raw).then(function(html) { show(html, raw); });
+    }).catch(function() {
+      err.textContent = "パスワードが違います";
+      btn.disabled = false;
+    });
+  });
+})();
+</script>
+</body></html>
